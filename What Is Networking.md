@@ -33,8 +33,6 @@ I learned that devices use IP and MAC addresses as identifiers. An IP address ca
 
 I also completed the interactive Wi-Fi lab and learned how a network might use MAC address controls to manage access.
 
-**[Insert screenshot: MAC address task]**
-
 **Answers**
 
 - What does “IP” stand for? **`Internet Protocol`**
@@ -46,8 +44,6 @@ I also completed the interactive Wi-Fi lab and learned how a network might use M
 ## 4. Ping (ICMP)
 
 I learned that `ping` uses ICMP packets to test whether a device is reachable and to measure how long a response takes. I used the task’s deployable website to ping an address and retrieve the flag.
-
-**[Insert screenshot: Ping task]**
 
 **Answers**
 
