@@ -28,9 +28,9 @@ I learned that HTML defines the structure and content of a webpage. HTML element
 
 In the practical exercises, I fixed a broken cat image and added a dog image to the page.
 
-**[Insert screenshot 1: Cat webpage after fixing the broken image]**
+<img width="1920" height="961" alt="1" src="https://github.com/user-attachments/assets/86296e6f-aefc-4abc-9cfd-58b22922901e" />
 
-**[Insert screenshot 2: HTML editor showing the added dog image and its result]**
+<img width="1920" height="950" alt="2" src="https://github.com/user-attachments/assets/21f662d6-3371-4104-901e-ba52e1e8b6c6" />
 
 **Answers**
 
@@ -43,9 +43,9 @@ I learned that JavaScript makes webpages interactive. It can change page content
 
 In the practical exercises, I changed the content of the demo element and added a button that updated its text when clicked.
 
-**[Insert screenshot 1: JavaScript code changing the demo element to “Hack the Planet”]**
+<img width="1920" height="926" alt="3" src="https://github.com/user-attachments/assets/c77844b3-3064-4dd4-acb9-f1998f982d56" />
 
-**[Insert screenshot 2: Webpage showing the button after it updates the text to “Button Clicked”]**
+<img width="961" height="349" alt="4" src="https://github.com/user-attachments/assets/83a00e95-d3e4-4240-add2-11b868615c36" />
 
 **Answer**
 
@@ -55,7 +55,7 @@ In the practical exercises, I changed the content of the demo element and added 
 
 I learned that sensitive data exposure can occur when a website fails to protect information in its front-end source code. Reviewing a page’s source can reveal information that developers meant to remove, such as credentials or hidden links.
 
-**[Insert screenshot: Page source showing the hidden password]**
+<img width="1920" height="959" alt="5" src="https://github.com/user-attachments/assets/470c1500-e8ae-4e84-acac-1d4d43e00e7d" />
 
 **Answer**
 
@@ -67,7 +67,7 @@ I learned that HTML injection can occur when a website displays user input witho
 
 The exercise involved injecting HTML so that a link to the specified website appeared on the page.
 
-**[Insert screenshot: HTML injection exercise showing the link displayed on the page]**
+<img width="1918" height="966" alt="7" src="https://github.com/user-attachments/assets/5d19f62d-6f28-4ed9-a1e0-8056b91ee01a" />
 
 **Answer**
 
