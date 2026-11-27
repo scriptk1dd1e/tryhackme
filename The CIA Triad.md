@@ -36,7 +36,7 @@ The room also showed how incidents can affect these principles. For example, exp
 
 I completed the exercise by sorting nine security incidents according to the CIA Triad pillar each one affected most.
 
-**[Insert screenshot: Task 3 lab exercise showing the completed CIA Triad classifications]**
+<img width="1917" height="952" alt="1" src="https://github.com/user-attachments/assets/8a4b77bb-6726-4c63-8910-48a12f231c1d" />
 
 **Answers**
 
